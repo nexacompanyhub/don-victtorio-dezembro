@@ -86,7 +86,7 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
 <header class="topo"><div class="wrap">
   <div class="eyebrow">Don Victtorio · Pizza &amp; Cucina · conteúdo orgânico</div>
   <h1>Dezembro no Don,<br>post a post</h1>
-  <p class="intro">Aqui está tudo o que vai ao ar de 30/11 a 31/12: a arte pronta (vídeo ou foto), a data, a legenda e as hashtags. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar: sua resposta chega direto para a NEXA, na hora.</p>
+  <p class="intro">Aqui está tudo o que vai ao ar de 30/11 a 31/12: a arte pronta (vídeo ou foto), a data, a legenda e as hashtags. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar: fica salvo aqui no link e a NEXA vê na hora.</p>
   <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
   <div class="semana" aria-label="A semana do Don">
     <div class="sd"><span class="sd-d">ter · qua · sex</span><b>Menu do Don</b><span>Entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa. Rolha Free para quem pede o menu.</span></div>
@@ -110,9 +110,9 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
 
 <footer class="rodape"><div class="wrap">
   <h2>Enviar as respostas</h2>
-  <p style="margin:0;max-width:62ch">Cada aprovação e cada ajuste já chega direto para a NEXA. Quando terminar, toque em <b>Enviar resumo para a NEXA</b> para fechar a revisão.</p>
+  <p style="margin:0;max-width:62ch">Tudo o que você marca e escreve fica salvo neste link na hora, e a equipe da NEXA vê as mesmas respostas. Se quiser, copie o resumo abaixo.</p>
   <textarea id="txtResp" readonly aria-label="Resumo das respostas"></textarea>
-  <div class="acoes"><button class="btn" id="btnEnviarResumo">Enviar resumo para a NEXA</button><button class="btn sec" id="btnCopiarResp" style="color:var(--creme);border-color:var(--taupe)">Copiar respostas</button></div>
+  <div class="acoes"><button class="btn sec" id="btnCopiarResp" style="color:var(--creme);border-color:var(--taupe)">Copiar respostas</button></div>
 </div></footer>
 
 <script>
@@ -128,29 +128,43 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     catch (e) { if (alvo) { alvo.focus(); alvo.select && alvo.select(); } toast("Selecione e copie com Ctrl+C"); }
   }
   function salvarLocal(){ try { localStorage.setItem(LS, JSON.stringify(estado)); } catch (e) {} }
-  const JF = "https://submit.jotform.com/submit/263347762738065";
-  const JFID = "263347762738065";
-  const timers = {};
+  const SB = "https://lfxsdeprgnoccnqdmpkc.supabase.co/rest/v1/aprovacoes";
+  const SBK = "sb_publishable_mj86U2Lf0QJBJZLob7Wz5w_ch5P2pZ7";
+  const PAG = "don-dez-2026";
+  const H = { apikey: SBK, "Content-Type": "application/json" };
+  const timers = {}; const quem = {};
   function nomeCliente(){ try { return localStorage.getItem(LS + "-nome") || ""; } catch (e) { return ""; } }
-  function enviaJF(campos){
-    const f = new FormData();
-    f.append("formID", JFID); f.append("simple_spc", JFID + "-" + JFID);
-    f.append("q2_q2_textbox0", campos.post || ""); f.append("q3_q3_textbox1", campos.titulo || "");
-    f.append("q4_q4_textbox2", campos.data || ""); f.append("q5_q5_textbox3", campos.status || "");
-    f.append("q6_q6_textarea4", campos.obs || ""); f.append("q7_q7_textbox5", nomeCliente() || "Cliente");
-    return fetch(JF, { method: "POST", mode: "no-cors", body: f });
-  }
+  function quando(iso){ try { const d = new Date(iso); return d.toLocaleDateString("pt-BR", {day:"2-digit", month:"2-digit"}) + " " + d.toLocaleTimeString("pt-BR", {hour:"2-digit", minute:"2-digit"}); } catch (e) { return ""; } }
+  function marcaSalvo(id, txt){ const sv = document.getElementById("sv-" + id); if (sv) sv.textContent = txt; }
   function agendaEnvio(id){
-    clearTimeout(timers[id]);
+    clearTimeout(timers[id]); marcaSalvo(id, "Salvando…");
     timers[id] = setTimeout(async () => {
-      const p = posts.find(x => x.id === id); const st = estado[id] || {};
-      const status = st.status === "aprovado" ? "Aprovado" : st.status === "ajustar" ? "Ajustar" : "Resposta desfeita";
+      const st = estado[id] || {};
       try {
-        await enviaJF({ post: id, titulo: p ? p.titulo : "", data: p ? p.dia : "", status, obs: st.nota || "" });
-        const sv = document.getElementById("sv-" + id); if (sv) sv.textContent = "Enviado para a NEXA ✓";
-      } catch (e) { const sv = document.getElementById("sv-" + id); if (sv) sv.textContent = "Sem conexão: tente de novo"; }
-    }, 2500);
+        const r = await fetch(SB + "?on_conflict=pagina,post_id", { method: "POST", headers: { ...H, Prefer: "resolution=merge-duplicates,return=representation" },
+          body: JSON.stringify({ pagina: PAG, post_id: id, status: st.status || "", nota: st.nota || "", nome: nomeCliente() }) });
+        if (!r.ok) throw new Error(r.status);
+        const j = await r.json(); if (j[0]) quem[id] = j[0];
+        marcaSalvo(id, "Salvo ✓ " + (quem[id] ? quando(quem[id].atualizado) : ""));
+      } catch (e) { marcaSalvo(id, "Não salvou: verifique a internet e toque de novo"); }
+    }, 800);
   }
+  let digitando = false;
+  async function carregaServidor(){
+    try {
+      const r = await fetch(SB + "?pagina=eq." + PAG + "&select=post_id,status,nota,nome,atualizado", { headers: H, cache: "no-store" });
+      if (!r.ok) return;
+      const rows = await r.json(); let mudou = false;
+      rows.forEach(v => {
+        quem[v.post_id] = v;
+        if (timers[v.post_id] && document.getElementById("sv-" + v.post_id)?.textContent === "Salvando…") return;
+        if (v.status !== (estado[v.post_id]?.status || "") || (v.nota || "") !== (estado[v.post_id]?.nota || "")) { estado[v.post_id] = { status: v.status || "", nota: v.nota || "" }; mudou = true; }
+      });
+      if (mudou) { salvarLocal(); if (posts.length && !digitando) render(); else atualizaResumo(); }
+      else if (posts.length) rows.forEach(v => { if (!timers[v.post_id]) marcaSalvo(v.post_id, rotulo(v)); });
+    } catch (e) {}
+  }
+  function rotulo(v){ return v && (v.status || v.nota) ? "Salvo" + (v.nome ? " por " + v.nome : "") + " · " + quando(v.atualizado) : ""; }
   async function salvar(id){
     salvarLocal(); atualizaResumo(); agendaEnvio(id);
     if (!db) return;
@@ -210,8 +224,8 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     const lin = el("div", "lin");
     const bOk = el("button", "op ok", "✓ Aprovado"), bAj = el("button", "op aj", "Ajustar");
     const ta = document.createElement("textarea"); ta.id = "nota-" + p.id; ta.placeholder = "O que você quer mudar neste post?"; ta.value = st.nota || "";
-    ta.hidden = st.status !== "ajustar"; ta.setAttribute("aria-label", "Ajuste para " + p.titulo);
-    const sv = el("span", "salvo", ""); sv.id = "sv-" + p.id;
+    ta.hidden = st.status !== "ajustar"; ta.setAttribute("aria-label", "Ajuste para " + p.titulo); ta.addEventListener("focus", () => digitando = true); ta.addEventListener("blur", () => digitando = false);
+    const sv = el("span", "salvo", rotulo(quem[p.id])); sv.id = "sv-" + p.id;
     function pinta(){
       const s = estado[p.id]?.status || "";
       bOk.setAttribute("aria-pressed", s === "aprovado"); bAj.setAttribute("aria-pressed", s === "ajustar");
@@ -220,13 +234,13 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     function marca(s){
       const atual = estado[p.id]?.status;
       estado[p.id] = { ...(estado[p.id] || {}), status: atual === s ? "" : s };
-      pinta(); salvar(p.id); sv.textContent = "Resposta guardada";
+      pinta(); salvar(p.id);
       if (estado[p.id].status === "ajustar") ta.focus();
       if (filtro === "pend") setTimeout(render, 600);
     }
     bOk.addEventListener("click", () => marca("aprovado"));
     bAj.addEventListener("click", () => marca("ajustar"));
-    let tm; ta.addEventListener("input", () => { estado[p.id] = { ...(estado[p.id] || {}), nota: ta.value }; clearTimeout(tm); tm = setTimeout(() => { salvar(p.id); sv.textContent = "Ajuste guardado"; }, 700); });
+    let tm; ta.addEventListener("input", () => { estado[p.id] = { ...(estado[p.id] || {}), nota: ta.value }; clearTimeout(tm); tm = setTimeout(() => { salvar(p.id); }, 700); });
     lin.append(bOk, bAj, sv); ap.append(lin, ta); info.appendChild(ap);
     pinta();
     card.appendChild(info);
@@ -281,32 +295,14 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     filtro = b.dataset.f; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
   }));
   $("#btnCopiarResp").addEventListener("click", () => copiar($("#txtResp").value, $("#txtResp")));
-  $("#btnEnviarResumo").addEventListener("click", async (ev) => {
-    const b = ev.currentTarget; b.disabled = true; b.textContent = "Enviando…";
-    try { await enviaJF({ post: "RESUMO", titulo: "Revisão completa de dezembro", data: new Date().toLocaleString("pt-BR"), status: "Resumo", obs: $("#txtResp").value }); b.textContent = "Resumo enviado ✓"; toast("Enviado para a NEXA"); }
-    catch (e) { b.disabled = false; b.textContent = "Enviar resumo para a NEXA"; toast("Sem conexão: tente de novo"); }
-  });
   const inNome = $("#nomeCliente");
   if (inNome) { inNome.value = nomeCliente(); inNome.addEventListener("input", () => { try { localStorage.setItem(LS + "-nome", inNome.value.trim()); } catch (e) {} }); }
 
   fetch("posts.json").then(r => r.json()).then(j => { posts = j; render(); })
     .catch(() => { $("#lista").textContent = "Não foi possível carregar o calendário. Recarregue a página."; });
 
-  // respostas compartilhadas (quando o visitante tem acesso): carrega e mantém em dia
-  (async () => {
-    try {
-      db = window.claude ? await window.claude.use("db") : null;
-      if (!db) return;
-      db.collection("aprovacoes").onSnapshot(snap => {
-        let mudou = false;
-        snap.docs.forEach(d => {
-          const v = d.data(); const id = d.id;
-          if (v && (v.status !== estado[id]?.status || (v.nota || "") !== (estado[id]?.nota || ""))) { estado[id] = { status: v.status || "", nota: v.nota || "" }; mudou = true; }
-        });
-        if (mudou) { salvarLocal(); if (posts.length && !document.activeElement?.matches("textarea")) render(); else atualizaResumo(); }
-      }, () => {});
-    } catch (e) { db = null; }
-  })();
+  // respostas compartilhadas: carrega do banco e atualiza a cada 10 s
+  carregaServidor(); setInterval(carregaServidor, 10000);
 })();
 </script>
 
