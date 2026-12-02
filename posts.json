@@ -1,0 +1,1482 @@
+[
+{
+"id": "C1",
+"data": "2026-11-30",
+"tipo": "Carrossel",
+"titulo": "Dezembro no Don",
+"midia": [
+{
+"t": "i",
+"src": "m/C1_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C1_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C1_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C1_04.jpg"
+},
+{
+"t": "i",
+"src": "m/C1_05.jpg"
+}
+],
+"copy": "Dezembro no Don. ✨\nTerça, quarta e sexta: Menu do Don, entrada + prato + sobremesa por R$ 109, com Rolha Free.\nQuinta: dia de pizza.\nSábado e domingo: a mesa é da turma, dos amigos e da família.\nDia 24 fechados · dia 25 abertos à noite.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #ExperienciaGastronomica #AmbienteAconchegante #Restaurante",
+"obs": "Confirmar horário do dia 25.",
+"dia": "segunda, 30/11"
+},
+{
+"id": "R1",
+"data": "2026-12-01",
+"tipo": "Reels",
+"titulo": "Quer impressionar?",
+"midia": [
+{
+"t": "v",
+"src": "m/R1_video.mp4",
+"poster": "m/R1_video.jpg"
+}
+],
+"copy": "Quer impressionar alguém essa semana? 🍷\nMesa reservada, luz baixa e uma noite pensada do começo ao fim.\nMenu do Don: entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa, de terça a sexta. E com o Rolha Free, você traz o seu vinho.\nReserve pelo WhatsApp: link na bio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba",
+"obs": "Narração regravada com o Menu do Don (terça, quarta e sexta).",
+"dia": "terça, 01/12"
+},
+{
+"id": "E1",
+"data": "2026-12-01",
+"tipo": "Estático",
+"titulo": "Quinta tem rodízio",
+"midia": [
+{
+"t": "i",
+"src": "m/E1_01.jpg"
+}
+],
+"copy": "Quinta é dia de pizza no Don. 🍕\nRodízio a noite inteira, das clássicas às autorais.\nJá marca a turma: Reserve pelo WhatsApp: link na bio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza",
+"obs": "",
+"dia": "terça, 01/12"
+},
+{
+"id": "R2",
+"data": "2026-12-02",
+"tipo": "Reels",
+"titulo": "Queijo esticando",
+"midia": [
+{
+"t": "v",
+"src": "m/R2_video.mp4",
+"poster": "m/R2_video.jpg"
+}
+],
+"copy": "Repara no queijo. 🧀\nMassa leve, borda macia e aquele fio que estica até o fim.\nSabia que as pizzas clássicas pequenas também entram no Menu do Don? Entrada + pizza + sobremesa por R$ 109, de terça a sexta.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #PizzaArtesanal #MassaLeve #Pizza",
+"obs": "",
+"dia": "quarta, 02/12"
+},
+{
+"id": "C2",
+"data": "2026-12-02",
+"tipo": "Carrossel",
+"titulo": "Mesa de grupo",
+"midia": [
+{
+"t": "v",
+"src": "m/C2_01_capa.mp4",
+"poster": "m/C2_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C2_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C2_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C2_04.jpg"
+}
+],
+"copy": "A mesa do seu grupo já tem lugar. 🥂\nFim de semana no Don é casa cheia do jeito bom: amigos, família, pratos no centro pra todo mundo dividir e uma equipe cuidando de cada detalhe.\nDiga a data e o número de pessoas no WhatsApp e a gente prepara a mesa.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "",
+"dia": "quarta, 02/12"
+},
+{
+"id": "R3",
+"data": "2026-12-03",
+"tipo": "Reels",
+"titulo": "Rodízio é no Don",
+"midia": [
+{
+"t": "v",
+"src": "m/R3_video.mp4",
+"poster": "m/R3_video.jpg"
+}
+],
+"copy": "Hoje é quinta. E você sabe o que isso significa. 🍕\nUma pizza atrás da outra, das clássicas às autorais, a noite inteira.\nChama a turma: quinta é dia de pizza no Don.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza",
+"obs": "",
+"dia": "quinta, 03/12"
+},
+{
+"id": "E2",
+"data": "2026-12-03",
+"tipo": "Estático",
+"titulo": "Parmegiana Canastra",
+"midia": [
+{
+"t": "i",
+"src": "m/E2_01.jpg"
+}
+],
+"copy": "Parmegiana Canastra. 🤤\nFilé mignon empanado, molho cremoso de queijo Canastra, muçarela gratinada e parmesão.\nServe 2 a 3 pessoas · R$ 185 · harmoniza com Barrica 143.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon",
+"obs": "",
+"dia": "quinta, 03/12"
+},
+{
+"id": "R4",
+"data": "2026-12-04",
+"tipo": "Reels",
+"titulo": "O seu momento é aqui",
+"midia": [
+{
+"t": "v",
+"src": "m/R4_video.mp4",
+"poster": "m/R4_video.jpg"
+}
+],
+"copy": "O fim de ano do seu grupo vai ser lembrado por esta noite. ✨\nMesa cheia, brinde, pratos no centro e uma equipe cuidando de cada detalhe.\nEmpresas, amigos e família: a mesa de dezembro é no Don. O seu momento é aqui.\nFale com a gente pelo WhatsApp e reserve.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "Fixar no topo do perfil.",
+"dia": "sexta, 04/12"
+},
+{
+"id": "C3",
+"data": "2026-12-04",
+"tipo": "Carrossel",
+"titulo": "Menu do Don",
+"midia": [
+{
+"t": "i",
+"src": "m/C3_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C3_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C3_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C3_04.jpg"
+}
+],
+"copy": "Sexta tem Menu do Don. 🍝\nEntrada, prato principal e sobremesa do Chef, como o Spaghetti al Formaggio & Filetto de massa fresca feita na casa.\nR$ 109 por pessoa, de terça a sexta. Traga o seu vinho: Rolha Free para quem pede o menu.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #MassaFresca #Spaghetti #CozinhaItaliana",
+"obs": "",
+"dia": "sexta, 04/12"
+},
+{
+"id": "R5",
+"data": "2026-12-05",
+"tipo": "Reels",
+"titulo": "Sábado em família",
+"midia": [
+{
+"t": "v",
+"src": "m/R5_video.mp4",
+"poster": "m/R5_video.jpg"
+}
+],
+"copy": "Mesa de sábado é mesa cheia. 👨‍👩‍👧‍👦\nA família chegando, a pizza no centro da mesa e aquela segunda que sempre aparece.\nO Don foi feito pra isso: reunir quem você gosta. Traz a família.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #FimDeSemana #PizzaEmFamilia #Familia #ExperienciaGastronomica #AmbienteAconchegante #Restaurante",
+"obs": "",
+"dia": "sábado, 05/12"
+},
+{
+"id": "E3",
+"data": "2026-12-05",
+"tipo": "Estático",
+"titulo": "Pesto & Parma",
+"midia": [
+{
+"t": "i",
+"src": "m/E3_01.jpg"
+}
+],
+"copy": "Novidade da casa: Pesto & Parma. 🌿\nPesto de manjericão, muçarela, tomate confitado, búfala e presunto parma com parmesão pós-forno.\nPequena R$ 99 · família R$ 166. Pra dividir com a turma no fim de semana.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #PizzaArtesanal #MassaLeve #Pizza #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "",
+"dia": "sábado, 05/12"
+},
+{
+"id": "V09",
+"data": "2026-12-05",
+"tipo": "Carrossel em vídeo",
+"titulo": "Parmegiana Canastra",
+"midia": [
+{
+"t": "v",
+"src": "m/V09_1.mp4",
+"poster": "m/V09_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V09_2.mp4",
+"poster": "m/V09_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V09_3.mp4",
+"poster": "m/V09_3.jpg"
+}
+],
+"copy": "Parmegiana Canastra. 🤤\nFilé mignon empanado, molho cremoso de queijo Canastra, muçarela gratinada e parmesão.\nPrato família pra duas ou três pessoas, com arroz e fritas: o almoço de sábado com a família está resolvido.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "sábado, 05/12"
+},
+{
+"id": "R6",
+"data": "2026-12-06",
+"tipo": "Reels",
+"titulo": "Pizza artesanal por dentro",
+"midia": [
+{
+"t": "v",
+"src": "m/R6_video.mp4",
+"poster": "m/R6_video.jpg"
+}
+],
+"copy": "Por trás de cada pizza do Don tem tempo, técnica e cuidado.\nMassa de fermentação natural, aberta na mão, ingrediente colocado um por um.\nDomingo é dia de reunir a família em volta dela.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #PizzaArtesanal #MassaLeve #Pizza #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "",
+"dia": "domingo, 06/12"
+},
+{
+"id": "C4",
+"data": "2026-12-06",
+"tipo": "Carrossel",
+"titulo": "Fim de ano no Don",
+"midia": [
+{
+"t": "i",
+"src": "m/C4_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C4_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C4_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C4_04.jpg"
+},
+{
+"t": "i",
+"src": "m/C4_05.jpg"
+}
+],
+"copy": "5 motivos pra fazer a sua confraternização no Don:\n1. O salão iluminado e aconchegante\n2. Pratos feitos pra dividir\n3. Rolha Free: traga o seu vinho\n4. Uma equipe que sabe receber grupos\n5. Reservar é fácil: chama no WhatsApp",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos #ExperienciaGastronomica #AmbienteAconchegante #Restaurante",
+"obs": "Rolha Free vale para quem pede o Menu do Don (terça a sexta): confirmar se vale para grupos no fim de semana.",
+"dia": "domingo, 06/12"
+},
+{
+"id": "C5",
+"data": "2026-12-07",
+"tipo": "Carrossel",
+"titulo": "Pizzas autorais",
+"midia": [
+{
+"t": "v",
+"src": "m/C5_01_capa.mp4",
+"poster": "m/C5_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C5_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C5_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C5_04.jpg"
+}
+],
+"copy": "As autorais da casa. 🍕\nPesto & Parma, Queijo Brie & Damasco, Filé & Roquefort: criações do Don com massa leve e ingredientes escolhidos a dedo.\nQual vai ser a sua?",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #PizzaArtesanal #MassaLeve #Pizza",
+"obs": "",
+"dia": "segunda, 07/12"
+},
+{
+"id": "V03",
+"data": "2026-12-07",
+"tipo": "Carrossel em vídeo",
+"titulo": "Pizzas especiais",
+"midia": [
+{
+"t": "v",
+"src": "m/V03_1.mp4",
+"poster": "m/V03_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V03_2.mp4",
+"poster": "m/V03_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V03_3.mp4",
+"poster": "m/V03_3.jpg"
+}
+],
+"copy": "Três especiais pra conhecer:\nCaprese: búfala ao pesto, parmesão, sweet grape, azeitonas e manjericão.\nGorgonzola & Pimenta: gorgonzola, bacon, geleia de abacaxi com pimenta e cebola roxa.\nGorgonzola al Pesto: nozes e gorgonzola ao pesto.\nQual vai primeiro?",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #PizzaArtesanal #MassaLeve #Pizza",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "segunda, 07/12"
+},
+{
+"id": "R7",
+"data": "2026-12-08",
+"tipo": "Reels",
+"titulo": "Ainda dá tempo hoje",
+"midia": [
+{
+"t": "v",
+"src": "m/R7_video.mp4",
+"poster": "m/R7_video.jpg"
+}
+],
+"copy": "Ainda dá tempo de impressionar hoje. 🍷\nUma mesa a dois, o vinho servido na hora certa e pratos feitos com calma.\nMenu do Don: entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa, de terça a sexta. E com o Rolha Free, você traz o seu vinho.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba",
+"obs": "Narração regravada: Menu do Don por R$ 109.",
+"dia": "terça, 08/12"
+},
+{
+"id": "E4",
+"data": "2026-12-08",
+"tipo": "Carrossel",
+"titulo": "Rodízio",
+"midia": [
+{
+"t": "v",
+"src": "m/E4_01_capa.mp4",
+"poster": "m/E4_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/E4_02.jpg"
+},
+{
+"t": "i",
+"src": "m/E4_03.jpg"
+},
+{
+"t": "i",
+"src": "m/E4_04.jpg"
+}
+],
+"copy": "Quinta tem pizza a noite inteira. 🍕\nUma atrás da outra, das clássicas às autorais.\nReserve a mesa da turma pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza",
+"obs": "",
+"dia": "terça, 08/12"
+},
+{
+"id": "R8",
+"data": "2026-12-09",
+"tipo": "Reels",
+"titulo": "Spaghetti feito na casa",
+"midia": [
+{
+"t": "v",
+"src": "m/R8_video.mp4",
+"poster": "m/R8_video.jpg"
+}
+],
+"copy": "Massa fresca, feita aqui dentro. 🍝\nSpaghetti al Formaggio & Filetto: tirinhas de filé mignon, molho de queijo e um toque de pesto.\nEle é um dos principais do Menu do Don: entrada + prato + sobremesa por R$ 109, de terça a sexta.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #MassaFresca #Spaghetti #CozinhaItaliana",
+"obs": "",
+"dia": "quarta, 09/12"
+},
+{
+"id": "C6",
+"data": "2026-12-09",
+"tipo": "Carrossel",
+"titulo": "Parmegiana",
+"midia": [
+{
+"t": "v",
+"src": "m/C6_01_capa.mp4",
+"poster": "m/C6_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C6_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C6_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C6_04.jpg"
+},
+{
+"t": "i",
+"src": "m/C6_05.jpg"
+}
+],
+"copy": "Parmegiana do Don: serve 2 a 3 pessoas. 🤤\nFilé mignon empanado, muçarela gratinada e parmesão, com arroz branco e fritas.\nCanastra ou clássica? Comenta a sua.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon",
+"obs": "",
+"dia": "quarta, 09/12"
+},
+{
+"id": "R9",
+"data": "2026-12-10",
+"tipo": "Reels",
+"titulo": "Quantas você aguenta?",
+"midia": [
+{
+"t": "v",
+"src": "m/R9_video.mp4",
+"poster": "m/R9_video.jpg"
+}
+],
+"copy": "Quantas você aguenta? 🍕🍕🍕\nCalabresa, pepperoni, seis formaggi, as autorais da casa e ainda as doces pra fechar.\nQuinta é dia de pizza no Don.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza",
+"obs": "",
+"dia": "quinta, 10/12"
+},
+{
+"id": "E5",
+"data": "2026-12-10",
+"tipo": "Estático",
+"titulo": "Parmegiana Clássica",
+"midia": [
+{
+"t": "i",
+"src": "m/E5_01.jpg"
+}
+],
+"copy": "Parmegiana Clássica. 🍅\nFilé mignon empanado, molho de tomate da casa, muçarela gratinada e parmesão. Acompanha arroz branco e fritas.\nServe 2 a 3 pessoas · R$ 185.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon",
+"obs": "",
+"dia": "quinta, 10/12"
+},
+{
+"id": "V01",
+"data": "2026-12-10",
+"tipo": "Carrossel em vídeo",
+"titulo": "Rodízio: uma atrás da outra",
+"midia": [
+{
+"t": "v",
+"src": "m/V01_1.mp4",
+"poster": "m/V01_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V01_2.mp4",
+"poster": "m/V01_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V01_3.mp4",
+"poster": "m/V01_3.jpg"
+}
+],
+"copy": "Quinta é dia de pizza no Don. 🍕\nElas chegam à sua mesa a noite inteira: calabresa, pepperoni, seis formaggi, as autorais da casa e ainda as doces pra fechar.\nReserve pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "quinta, 10/12"
+},
+{
+"id": "R10",
+"data": "2026-12-11",
+"tipo": "Reels patrocinado",
+"titulo": "Confraternização",
+"midia": [
+{
+"t": "v",
+"src": "m/R10_video.mp4",
+"poster": "m/R10_video.jpg"
+}
+],
+"copy": "Tem noite que a gente só janta, e tem noite que vira memória. ✨\nRecepção na porta, mesa posta, vinho na hora certa e pizza no centro pra todo mundo dividir.\nDezembro é o mês de reunir quem importa: a equipe, os amigos, a família. Escolha a data e chama a gente no WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "Peça de anúncio (Meta Ads). Também pode ir no feed.",
+"dia": "sexta, 11/12"
+},
+{
+"id": "E6",
+"data": "2026-12-11",
+"tipo": "Estático",
+"titulo": "Rolha Free",
+"midia": [
+{
+"t": "i",
+"src": "m/E6_01.jpg"
+}
+],
+"copy": "Traga o seu vinho. 🍷\nRolha Free para quem pede o Menu do Don: entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa.\nDe terça a sexta. Reserve pelo WhatsApp: link na bio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #Vinho #Harmonizacao #Brinde",
+"obs": "",
+"dia": "sexta, 11/12"
+},
+{
+"id": "V08",
+"data": "2026-12-11",
+"tipo": "Carrossel em vídeo",
+"titulo": "Antipasti pra dividir",
+"midia": [
+{
+"t": "v",
+"src": "m/V08_1.mp4",
+"poster": "m/V08_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V08_2.mp4",
+"poster": "m/V08_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V08_3.mp4",
+"poster": "m/V08_3.jpg"
+}
+],
+"copy": "Pra começar e dividir: Bruschetta Caprese, Crostini com pastinha de gorgonzola e Salada Parma no centro da mesa. 🍅\nA Bruschetta Caprese ainda é uma das entradas do Menu do Don, de terça a sexta.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Antipasti #Entradas #PraDividir #MenuDoDon #RolhaFree #JantarEmUberaba",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "sexta, 11/12"
+},
+{
+"id": "R11",
+"data": "2026-12-12",
+"tipo": "Reels patrocinado",
+"titulo": "Parmegiana Canastra",
+"midia": [
+{
+"t": "v",
+"src": "m/R11_video.mp4",
+"poster": "m/R11_video.jpg"
+}
+],
+"copy": "Ela chega coberta. E quando a gente levanta a tampa, é isso aqui. 🤤\nFilé mignon empanado, molho cremoso de queijo Canastra e muçarela gratinada. Serve 2 a 3 pessoas, com arroz e fritas.\nO prato perfeito pra dividir com a família no fim de semana.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "Peça de anúncio (Meta Ads). Também pode ir no feed.",
+"dia": "sábado, 12/12"
+},
+{
+"id": "E7",
+"data": "2026-12-12",
+"tipo": "Estático",
+"titulo": "Fim de semana é pizzaria",
+"midia": [
+{
+"t": "i",
+"src": "m/E7_01.jpg"
+}
+],
+"copy": "Fim de semana é pizzaria no Don. 🍕\nSábado e domingo, a pizza no centro da mesa, os amigos chegando e a família inteira reunida.\nTraz a turma.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #FimDeSemana #PizzaEmFamilia #Familia #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "",
+"dia": "sábado, 12/12"
+},
+{
+"id": "V07",
+"data": "2026-12-12",
+"tipo": "Carrossel em vídeo",
+"titulo": "Confraternização de fim de ano",
+"midia": [
+{
+"t": "v",
+"src": "m/V07_1.mp4",
+"poster": "m/V07_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V07_2.mp4",
+"poster": "m/V07_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V07_3.mp4",
+"poster": "m/V07_3.jpg"
+}
+],
+"copy": "O fim de ano da sua turma merece mesa cheia. 🥂\nPrato do Chef pra dividir (ancho assado com spaghetti de massa fresca à Carbonara), drinks da casa, vinhos e Aperol Spritz pro brinde.\nEmpresas, amigos e família: reserve a confraternização do fim de semana pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos #Drinks #AperolSpritz #Brinde",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "sábado, 12/12"
+},
+{
+"id": "R12",
+"data": "2026-12-13",
+"tipo": "Reels",
+"titulo": "Quem cuida da sua mesa",
+"midia": [
+{
+"t": "v",
+"src": "m/R12_video.mp4",
+"poster": "m/R12_video.jpg"
+}
+],
+"copy": "Do momento em que você chega até a sobremesa, tem alguém cuidando da sua mesa.\nA taça que nunca fica vazia, o prato que chega quente, o garçom que lembra do seu pedido.\nÉ essa experiência que faz a turma voltar. Reserve pelo WhatsApp: link na bio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #ExperienciaGastronomica #AmbienteAconchegante #Restaurante #NossaEquipe #Hospitalidade #Atendimento",
+"obs": "",
+"dia": "domingo, 13/12"
+},
+{
+"id": "C7",
+"data": "2026-12-13",
+"tipo": "Carrossel",
+"titulo": "Petit gâteau",
+"midia": [
+{
+"t": "v",
+"src": "m/C7_01_capa.mp4",
+"poster": "m/C7_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C7_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C7_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C7_04.jpg"
+}
+],
+"copy": "Petit gâteau quentinho, feito na casa. 🍫\nDe Nutella ou de doce de leite caseiro com canela, sempre com sorvete de baunilha.\nPra fechar o domingo em família. Marca quem divide com você.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Sobremesa #PizzaDoce #DocesQueAmamos #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "",
+"dia": "domingo, 13/12"
+},
+{
+"id": "C8",
+"data": "2026-12-14",
+"tipo": "Carrossel",
+"titulo": "Últimas datas",
+"midia": [
+{
+"t": "i",
+"src": "m/C8_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C8_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C8_03.jpg"
+}
+],
+"copy": "Últimas datas para confraternizar. 📅\nA mesa longa já está posta esperando o seu grupo: amigos, família ou a equipe da empresa.\nGaranta o seu fim de semana pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "",
+"dia": "segunda, 14/12"
+},
+{
+"id": "V04",
+"data": "2026-12-14",
+"tipo": "Carrossel em vídeo",
+"titulo": "Pizzas autorais",
+"midia": [
+{
+"t": "v",
+"src": "m/V04_1.mp4",
+"poster": "m/V04_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V04_2.mp4",
+"poster": "m/V04_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V04_3.mp4",
+"poster": "m/V04_3.jpg"
+}
+],
+"copy": "Filé & Aglio: filé mignon temperado, alho poró, cebola roxa, cream cheese, cebolinha e raspas de limão siciliano.\nParma pós-forno: nas autorais Di Parma, Búfala & Parma e Pesto & Parma, o parma entra depois do forno.\nE pra fechar, a doce de M&M's.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #PizzaArtesanal #MassaLeve #Pizza",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "segunda, 14/12"
+},
+{
+"id": "R13",
+"data": "2026-12-15",
+"tipo": "Reels",
+"titulo": "Presente que se vive",
+"midia": [
+{
+"t": "v",
+"src": "m/R13_video.mp4",
+"poster": "m/R13_video.jpg"
+}
+],
+"copy": "Esse ano, dá uma noite. 🎁\nUm jantar vale mais do que muito presente: entrada, prato e a sobremesa no final.\nMenu do Don: entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa, de terça a sexta. E com o Rolha Free, você traz o seu vinho.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #NatalEmUberaba #Natal #Dezembro",
+"obs": "Narração regravada com o Menu do Don (terça, quarta e sexta).",
+"dia": "terça, 15/12"
+},
+{
+"id": "E8",
+"data": "2026-12-15",
+"tipo": "Estático",
+"titulo": "Quinta: rodízio",
+"midia": [
+{
+"t": "i",
+"src": "m/E8_01.jpg"
+}
+],
+"copy": "Quinta é dia de pizza no Don. 🍕\nA noite inteira, uma atrás da outra.\nReserve a mesa da turma pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza",
+"obs": "",
+"dia": "terça, 15/12"
+},
+{
+"id": "R14",
+"data": "2026-12-16",
+"tipo": "Reels",
+"titulo": "Grand Gâteau Kinder Bueno",
+"midia": [
+{
+"t": "v",
+"src": "m/R14_video.mp4",
+"poster": "m/R14_video.jpg"
+}
+],
+"copy": "Deixa espaço pra sobremesa. 🍫\nGrand Gâteau Kinder Bueno: bolinho quente recheado de Nutella, sorvete de baunilha, calda de chocolate branco e pedaços de Kinder Bueno.\nE no Menu do Don a sobremesa do Chef já está incluída: R$ 109 de terça a sexta.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Sobremesa #PizzaDoce #DocesQueAmamos #MenuDoDon #RolhaFree #JantarEmUberaba",
+"obs": "",
+"dia": "quarta, 16/12"
+},
+{
+"id": "C9",
+"data": "2026-12-16",
+"tipo": "Carrossel",
+"titulo": "Drinks",
+"midia": [
+{
+"t": "v",
+"src": "m/C9_01_capa.mp4",
+"poster": "m/C9_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C9_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C9_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C9_04.jpg"
+},
+{
+"t": "i",
+"src": "m/C9_05.jpg"
+}
+],
+"copy": "Pra brindar dezembro. 🍹\nAperol Spritz, Gin & Tonic Garden, Frizz Berry e os drinks da casa.\nQual você pede primeiro?",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Drinks #AperolSpritz #Brinde",
+"obs": "",
+"dia": "quarta, 16/12"
+},
+{
+"id": "R15",
+"data": "2026-12-17",
+"tipo": "Reels patrocinado",
+"titulo": "Rodízio",
+"midia": [
+{
+"t": "v",
+"src": "m/R15_video.mp4",
+"poster": "m/R15_video.jpg"
+}
+],
+"copy": "Quinta-feira o forno do Don não para. 🔥\nMassa leve de fermentação natural, ingredientes frescos e aquele queijo que estica até o último pedaço.\nChama a turma e vem com fome: quinta é dia de pizza no Don.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza",
+"obs": "Peça de anúncio (Meta Ads). Também pode ir no feed.",
+"dia": "quinta, 17/12"
+},
+{
+"id": "E9",
+"data": "2026-12-17",
+"tipo": "Estático",
+"titulo": "Horários de Natal",
+"midia": [
+{
+"t": "i",
+"src": "m/E9_01.jpg"
+}
+],
+"copy": "Horários de Natal no Don. 🎄\n24/12: fechados para estar com as nossas famílias.\n25/12: abertos à noite.\nReserve o dia 25 pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #NatalEmUberaba #Natal #Dezembro",
+"obs": "Confirmar horário do dia 25.",
+"dia": "quinta, 17/12"
+},
+{
+"id": "V02",
+"data": "2026-12-17",
+"tipo": "Carrossel em vídeo",
+"titulo": "Rodízio: mesa da turma",
+"midia": [
+{
+"t": "v",
+"src": "m/V02_1.mp4",
+"poster": "m/V02_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V02_2.mp4",
+"poster": "m/V02_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V02_3.mp4",
+"poster": "m/V02_3.jpg"
+}
+],
+"copy": "Pizza no centro da mesa e ninguém fica de fora. 🍕\nQuinta é dia de juntar a turma no rodízio do Don.\nGaranta a mesa pelo WhatsApp e venha com fome.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #RodizioDePizza #QuintaDePizza #Pizza #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "quinta, 17/12"
+},
+{
+"id": "R16",
+"data": "2026-12-18",
+"tipo": "Reels",
+"titulo": "Por que a massa é leve",
+"midia": [
+{
+"t": "v",
+"src": "m/R16_video.mp4",
+"poster": "m/R16_video.jpg"
+}
+],
+"copy": "Pizza boa não pesa. E a gente te conta por quê.\nA massa do Don é de fermentação natural: descansa o tempo certo antes de ir pro forno.\nNo Menu do Don você escolhe uma pizza clássica pequena como prato principal: R$ 109 com entrada e sobremesa, de terça a sexta.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #PizzaArtesanal #MassaLeve #Pizza",
+"obs": "",
+"dia": "sexta, 18/12"
+},
+{
+"id": "C10",
+"data": "2026-12-18",
+"tipo": "Carrossel",
+"titulo": "Massas frescas",
+"midia": [
+{
+"t": "i",
+"src": "m/C10_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C10_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C10_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C10_04.jpg"
+},
+{
+"t": "i",
+"src": "m/C10_05.jpg"
+}
+],
+"copy": "Sexta é dia de Menu do Don. 🍝\nSpaghetti al Formaggio & Filetto, Spaghetti di Shimeji & Brie al Tartufo e os risotos da casa entram como prato principal.\nEntrada + prato + sobremesa por R$ 109, com Rolha Free.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #MassaFresca #Spaghetti #CozinhaItaliana",
+"obs": "",
+"dia": "sexta, 18/12"
+},
+{
+"id": "R17",
+"data": "2026-12-19",
+"tipo": "Reels",
+"titulo": "Quem faz o Don",
+"midia": [
+{
+"t": "v",
+"src": "m/R17_video.mp4",
+"poster": "m/R17_video.jpg"
+}
+],
+"copy": "Por trás de cada mesa tem uma equipe que conhece cada prato de cor.\nNo fim de semana a casa enche de amigos e famílias, e é aí que essa equipe brilha.\nNa próxima visita, pergunta pro seu garçom qual é o prato favorito dele. 😉",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #NossaEquipe #Hospitalidade #Atendimento #ExperienciaGastronomica #AmbienteAconchegante #Restaurante",
+"obs": "",
+"dia": "sábado, 19/12"
+},
+{
+"id": "E10",
+"data": "2026-12-19",
+"tipo": "Estático",
+"titulo": "Pizzas autorais",
+"midia": [
+{
+"t": "i",
+"src": "m/E10_01.jpg"
+}
+],
+"copy": "Pizzas autorais do Don. 🍕\nPequena ou família: Pesto & Parma, Queijo Brie & Damasco, Filé & Roquefort, Filé & Brie e mais.\nPede uma de cada e divide com a turma.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #PizzaArtesanal #MassaLeve #Pizza #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "",
+"dia": "sábado, 19/12"
+},
+{
+"id": "V10",
+"data": "2026-12-19",
+"tipo": "Carrossel em vídeo",
+"titulo": "Parmegiana: Clássica ou Canastra?",
+"midia": [
+{
+"t": "v",
+"src": "m/V10_1.mp4",
+"poster": "m/V10_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V10_2.mp4",
+"poster": "m/V10_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V10_3.mp4",
+"poster": "m/V10_3.jpg"
+}
+],
+"copy": "Clássica, com molho de tomate da casa, ou Canastra, com molho cremoso de queijo Canastra?\nAs duas com filé mignon empanado, arroz e fritas, pra dividir com a família no fim de semana.\nComenta a sua. 👇",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "sábado, 19/12"
+},
+{
+"id": "R18",
+"data": "2026-12-20",
+"tipo": "Reels",
+"titulo": "Pizza no centro da mesa",
+"midia": [
+{
+"t": "v",
+"src": "m/R18_video.mp4",
+"poster": "m/R18_video.jpg"
+}
+],
+"copy": "O melhor lugar da mesa é o do meio. 🍕\nÉ ali que a pizza chega, que as mãos se encontram e que a conversa fica mais gostosa.\nDomingo é dia de reunir a família no Don. Reserve pelo WhatsApp: link na bio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #FimDeSemana #PizzaEmFamilia #Familia #ExperienciaGastronomica #AmbienteAconchegante #Restaurante",
+"obs": "",
+"dia": "domingo, 20/12"
+},
+{
+"id": "C11",
+"data": "2026-12-20",
+"tipo": "Carrossel",
+"titulo": "Natal à noite",
+"midia": [
+{
+"t": "i",
+"src": "m/C11_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C11_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C11_03.jpg"
+}
+],
+"copy": "O Natal continua à mesa. 🎄\nDia 25 abrimos à noite, com o salão iluminado e lugar pra família inteira.\nReserve a noite do dia 25 pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #NatalEmUberaba #Natal #Dezembro #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "Confirmar horário do dia 25.",
+"dia": "domingo, 20/12"
+},
+{
+"id": "C12",
+"data": "2026-12-21",
+"tipo": "Carrossel",
+"titulo": "Pizza doce",
+"midia": [
+{
+"t": "v",
+"src": "m/C12_01_capa.mp4",
+"poster": "m/C12_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C12_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C12_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C12_04.jpg"
+}
+],
+"copy": "Pizza doce pra fechar a noite. 🍫\nKinder Bueno, Ferrero Rocher, Ovomaltine, M&M's, Nutella: todas com muçarela e leite condensado.\nQual é a sua?",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Sobremesa #PizzaDoce #DocesQueAmamos",
+"obs": "",
+"dia": "segunda, 21/12"
+},
+{
+"id": "V05",
+"data": "2026-12-21",
+"tipo": "Carrossel em vídeo",
+"titulo": "Menu do Don a dois",
+"midia": [
+{
+"t": "v",
+"src": "m/V05_1.mp4",
+"poster": "m/V05_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V05_2.mp4",
+"poster": "m/V05_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V05_3.mp4",
+"poster": "m/V05_3.jpg"
+}
+],
+"copy": "Uma noite completa no Don. 🍷\nBrie Folhado pra começar, Spaghetti al Formaggio & Filetto de massa fresca e, pra fechar, o Grand Gâteau Kinder Bueno.\nBrie e Spaghetti também estão no Menu do Don: entrada + prato + sobremesa por R$ 109, de terça a sexta.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "segunda, 21/12"
+},
+{
+"id": "R19",
+"data": "2026-12-22",
+"tipo": "Reels",
+"titulo": "Antes da ceia",
+"midia": [
+{
+"t": "v",
+"src": "m/R19_video.mp4",
+"poster": "m/R19_video.jpg"
+}
+],
+"copy": "Antes da ceia, uma noite só de vocês. 🎄\nMesa reservada, uma taça de vinho e a sobremesa no final.\nMenu do Don: entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa, de terça a sexta. E com o Rolha Free, você traz o seu vinho.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #NatalEmUberaba #Natal #Dezembro",
+"obs": "Narração regravada: na semana do Natal o Menu do Don fica na terça e na quarta (sexta é dia 25).",
+"dia": "terça, 22/12"
+},
+{
+"id": "E11",
+"data": "2026-12-22",
+"tipo": "Estático",
+"titulo": "Reserve o dia 25",
+"midia": [
+{
+"t": "i",
+"src": "m/E11_01.jpg"
+}
+],
+"copy": "Reserve o dia 25. 🎄\nNo Natal abrimos à noite: mesas limitadas.\nGaranta a sua pelo WhatsApp.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #NatalEmUberaba #Natal #Dezembro",
+"obs": "Confirmar horário do dia 25.",
+"dia": "terça, 22/12"
+},
+{
+"id": "R20",
+"data": "2026-12-23",
+"tipo": "Reels",
+"titulo": "Antipasti",
+"midia": [
+{
+"t": "v",
+"src": "m/R20_video.mp4",
+"poster": "m/R20_video.jpg"
+}
+],
+"copy": "Começa assim. 🍅\nBrie Folhado com geleia de amora e Bruschetta Caprese: as duas estão entre as entradas do Menu do Don.\nEntrada + prato + sobremesa por R$ 109, de terça a sexta.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #Antipasti #Entradas #PraDividir",
+"obs": "",
+"dia": "quarta, 23/12"
+},
+{
+"id": "C13",
+"data": "2026-12-23",
+"tipo": "Carrossel",
+"titulo": "Bruschetta Caprese",
+"midia": [
+{
+"t": "i",
+"src": "m/C13_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C13_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C13_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C13_04.jpg"
+}
+],
+"copy": "Bruschetta Caprese. 🍅\nPão italiano assado, tomates, pesto de manjericão e muçarela de búfala.\nÉ uma das entradas do Menu do Don: R$ 109 com prato principal e sobremesa.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #Antipasti #Entradas #PraDividir",
+"obs": "",
+"dia": "quarta, 23/12"
+},
+{
+"id": "R21",
+"data": "2026-12-24",
+"tipo": "Reels",
+"titulo": "Feliz Natal da equipe",
+"midia": [
+{
+"t": "v",
+"src": "m/R21_video.mp4",
+"poster": "m/R21_video.jpg"
+}
+],
+"copy": "Hoje a gente fecha pra estar com a nossa família. ❤️\nObrigado por cada mesa, cada brinde e cada noite que vocês dividiram com a gente em 2026.\nFeliz Natal, de toda a equipe Don Victtorio. Amanhã (25) à noite, a gente te espera.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #NatalEmUberaba #Natal #Dezembro #NossaEquipe #Hospitalidade #Atendimento",
+"obs": "Confirmar horário do dia 25.",
+"dia": "quinta, 24/12"
+},
+{
+"id": "E12",
+"data": "2026-12-24",
+"tipo": "Estático",
+"titulo": "Feliz Natal",
+"midia": [
+{
+"t": "i",
+"src": "m/E12_01.jpg"
+}
+],
+"copy": "Feliz Natal. ❤️\nQue a sua mesa esteja cheia de quem você ama.\nCom carinho, equipe Don Victtorio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #NatalEmUberaba #Natal #Dezembro",
+"obs": "",
+"dia": "quinta, 24/12"
+},
+{
+"id": "R22",
+"data": "2026-12-25",
+"tipo": "Reels",
+"titulo": "Natal à noite",
+"midia": [
+{
+"t": "v",
+"src": "m/R22_video.mp4",
+"poster": "m/R22_video.jpg"
+}
+],
+"copy": "O Natal não acabou. Ele continua à mesa. 🎄\nHoje à noite o Don está aberto, com o salão iluminado, a pizza saindo do forno e lugar pra família inteira.\nReserve pelo WhatsApp e vem.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #NatalEmUberaba #Natal #Dezembro #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "Confirmar horário de abertura do dia 25 e se o Menu do Don vale nesse dia.",
+"dia": "sexta, 25/12"
+},
+{
+"id": "C14",
+"data": "2026-12-25",
+"tipo": "Carrossel",
+"titulo": "Rolha Free",
+"midia": [
+{
+"t": "v",
+"src": "m/C14_01_capa.mp4",
+"poster": "m/C14_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C14_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C14_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C14_04.jpg"
+}
+],
+"copy": "Ganhou vinho no Natal? Traga pro Don. 🍷\nRolha Free para quem pede o Menu do Don: entrada, prato e sobremesa por R$ 109, de terça a sexta.\nReserve pelo WhatsApp: link na bio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #Vinho #Harmonizacao #Brinde",
+"obs": "",
+"dia": "sexta, 25/12"
+},
+{
+"id": "R23",
+"data": "2026-12-26",
+"tipo": "Reels",
+"titulo": "Sábado pós-Natal",
+"midia": [
+{
+"t": "v",
+"src": "m/R23_video.mp4",
+"poster": "m/R23_video.jpg"
+}
+],
+"copy": "Depois do Natal, ninguém quer cozinhar. 😌\nDeixa a cozinha com a gente: pizza no centro da mesa, parmegiana pra dividir e sobremesa no final.\nFim de semana é de reunir a família no Don.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #FimDeSemana #PizzaEmFamilia #Familia #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "",
+"dia": "sábado, 26/12"
+},
+{
+"id": "E13",
+"data": "2026-12-26",
+"tipo": "Estático",
+"titulo": "Queijo Brie & Damasco",
+"midia": [
+{
+"t": "i",
+"src": "m/E13_01.jpg"
+}
+],
+"copy": "Queijo Brie & Damasco. 🍑\nMuçarela, queijo brie, geleia de damasco, lâminas de presunto parma, hortelã e gotas de creme de leite.\nPequena R$ 99 · família R$ 166. Pra dividir com a turma.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #PizzaArtesanal #MassaLeve #Pizza #Confraternizacao #ConfraternizacaoDeFimDeAno #EntreAmigos",
+"obs": "",
+"dia": "sábado, 26/12"
+},
+{
+"id": "R24",
+"data": "2026-12-27",
+"tipo": "Reels",
+"titulo": "Foodporn do ano",
+"midia": [
+{
+"t": "v",
+"src": "m/R24_video.mp4",
+"poster": "m/R24_video.jpg"
+}
+],
+"copy": "Se você só puder ver um vídeo do Don, que seja este. 🔥\nQueijo esticando, parmegiana chegando à mesa, pizza saindo quentinha e sobremesa pra fechar.\nTudo o que saiu do nosso forno em 2026. Marca quem vem com você no próximo fim de semana.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #ExperienciaGastronomica #AmbienteAconchegante #Restaurante #FimDeSemana #PizzaEmFamilia #Familia",
+"obs": "",
+"dia": "domingo, 27/12"
+},
+{
+"id": "C15",
+"data": "2026-12-27",
+"tipo": "Carrossel",
+"titulo": "2026 no Don",
+"midia": [
+{
+"t": "v",
+"src": "m/C15_01_capa.mp4",
+"poster": "m/C15_01_capa.jpg"
+},
+{
+"t": "i",
+"src": "m/C15_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C15_03.jpg"
+}
+],
+"copy": "2026 no Don. 🧀\nO queijo esticando, as mesas cheias de amigos e famílias e cada pizza dividida com vocês.\nObrigado pelo ano. Reserve a primeira noite de 2027.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Retrospectiva2026 #Obrigado #AnoNovo #ExperienciaGastronomica #AmbienteAconchegante #Restaurante",
+"obs": "",
+"dia": "domingo, 27/12"
+},
+{
+"id": "C16",
+"data": "2026-12-28",
+"tipo": "Carrossel",
+"titulo": "Filetto ai Funghi",
+"midia": [
+{
+"t": "i",
+"src": "m/C16_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C16_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C16_03.jpg"
+},
+{
+"t": "i",
+"src": "m/C16_04.jpg"
+}
+],
+"copy": "Filetto ai Funghi. 🍖\nEscalopes de filé mignon assados com molho fonduta de parmesão e risoto de shimeji fresco com ervas.\nPrato família pra dividir entre duas ou três pessoas.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon",
+"obs": "",
+"dia": "segunda, 28/12"
+},
+{
+"id": "V06",
+"data": "2026-12-28",
+"tipo": "Carrossel em vídeo",
+"titulo": "Jantar a dois",
+"midia": [
+{
+"t": "v",
+"src": "m/V06_1.mp4",
+"poster": "m/V06_1.jpg"
+},
+{
+"t": "v",
+"src": "m/V06_2.mp4",
+"poster": "m/V06_2.jpg"
+},
+{
+"t": "v",
+"src": "m/V06_3.mp4",
+"poster": "m/V06_3.jpg"
+}
+],
+"copy": "Um vinho servido na hora certa, o Filetto ai Funghi e um petit gâteau quentinho no final. 🍷\nE de terça a sexta, quem pede o Menu do Don ainda traz o próprio vinho com o Rolha Free.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #Vinho #Harmonizacao #Brinde",
+"obs": "Novo formato (cardápio em vídeo). Data sugerida: entra como post extra do dia.",
+"novo": true,
+"dia": "segunda, 28/12"
+},
+{
+"id": "R25",
+"data": "2026-12-29",
+"tipo": "Reels",
+"titulo": "Última noite do ano",
+"midia": [
+{
+"t": "v",
+"src": "m/R25_video.mp4",
+"poster": "m/R25_video.jpg"
+}
+],
+"copy": "Fecha o ano com quem importa. 🥂\nUma mesa a dois, um brinde e aquela noite sem pressa.\nMenu do Don: entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa, de terça a sexta. E com o Rolha Free, você traz o seu vinho.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #Retrospectiva2026 #Obrigado #AnoNovo",
+"obs": "Narração regravada: na última semana do ano o Menu do Don fica na terça e na quarta (sexta é 01/01).",
+"dia": "terça, 29/12"
+},
+{
+"id": "E14",
+"data": "2026-12-29",
+"tipo": "Estático",
+"titulo": "Comece 2027",
+"midia": [
+{
+"t": "i",
+"src": "m/E14_01.jpg"
+}
+],
+"copy": "Comece 2027 no Don. ✨\nAs reservas de janeiro estão abertas.\nReserve pelo WhatsApp: link na bio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Retrospectiva2026 #Obrigado #AnoNovo",
+"obs": "",
+"dia": "terça, 29/12"
+},
+{
+"id": "R26",
+"data": "2026-12-30",
+"tipo": "Reels",
+"titulo": "Os favoritos do Don",
+"midia": [
+{
+"t": "v",
+"src": "m/R26_video.mp4",
+"poster": "m/R26_video.jpg"
+}
+],
+"copy": "Os pratos que fazem as pessoas voltarem. ⭐\nParmegiana Canastra. Brie Folhado. Pizzas autorais. E o Grand Gâteau pra fechar.\nQual desses é o seu favorito? Comenta aqui. 👇",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Parmegiana #PratoFamilia #FileMignon #PizzaArtesanal #MassaLeve #Pizza",
+"obs": "",
+"dia": "quarta, 30/12"
+},
+{
+"id": "C17",
+"data": "2026-12-30",
+"tipo": "Carrossel",
+"titulo": "Saladas",
+"midia": [
+{
+"t": "i",
+"src": "m/C17_01.jpg"
+},
+{
+"t": "i",
+"src": "m/C17_02.jpg"
+},
+{
+"t": "i",
+"src": "m/C17_03.jpg"
+}
+],
+"copy": "Leve e cheio de sabor. 🥗\nA Salada de Quinoa é uma das entradas do Menu do Don: entrada + prato + sobremesa por R$ 109, de terça a sexta.\nE ainda tem a Salada Parma e a Salada do Chef no cardápio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #MenuDoDon #RolhaFree #JantarEmUberaba #Antipasti #Entradas #PraDividir",
+"obs": "",
+"dia": "quarta, 30/12"
+},
+{
+"id": "R27",
+"data": "2026-12-31",
+"tipo": "Reels",
+"titulo": "Obrigado, 2026",
+"midia": [
+{
+"t": "v",
+"src": "m/R27_video.mp4",
+"poster": "m/R27_video.jpg"
+}
+],
+"copy": "Obrigado por cada mesa de 2026. ❤️\nPor cada brinde, cada aniversário, cada confraternização e cada pizza dividida.\nEm 2027, o seu momento continua aqui. Feliz ano novo, do Don Victtorio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Retrospectiva2026 #Obrigado #AnoNovo",
+"obs": "",
+"dia": "quinta, 31/12"
+},
+{
+"id": "E15",
+"data": "2026-12-31",
+"tipo": "Estático",
+"titulo": "Feliz 2027",
+"midia": [
+{
+"t": "i",
+"src": "m/E15_01.jpg"
+}
+],
+"copy": "Feliz 2027! 🥂\nObrigado por cada mesa de 2026. Que o novo ano venha cheio de encontros.\nEquipe Don Victtorio.",
+"hashtags": "#DonVicttorio #Uberaba #PizzariaUberaba #OndeComerEmUberaba #Retrospectiva2026 #Obrigado #AnoNovo",
+"obs": "Se for incluir horários de 31/12 e 01/01, confirmar com o cliente.",
+"dia": "quinta, 31/12"
+}
+]

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+</head>
+<body>
+<title>Don Victtorio · Dezembro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=STIX+Two+Text:ital,wght@1,400;1,500&display=swap">
+<style>
+/* Layout: calendário vertical por dia; cada post = arte à esquerda, texto e aprovação à direita (empilha no celular). Visual único, claro, da marca. */
+:root{
+  --creme:#F7F1EB; --papel:#FFFDF9; --nero:#191C1A; --grafite:#242926; --oliva:#3D423E;
+  --taupe:#BAA38E; --taupe-esc:#7A6450; --linha:#E4D9CC; --ok:#3F6B4E; --okbg:#E3EEE6; --aj:#9A4F2C; --ajbg:#F6E6DC;
+  --serif:"STIX Two Text",Georgia,"Times New Roman",serif; --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+body{background:var(--creme);color:var(--nero);font-family:var(--sans);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--nero)}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.topo{background:var(--nero);color:var(--creme)}
+header.topo .wrap{padding-block:34px 28px;display:grid;gap:14px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe)}
+h1{font:italic 400 clamp(34px,6vw,54px)/1.02 var(--serif);margin:0;text-wrap:balance}
+.intro{max-width:62ch;color:#D9CFC4;margin:0}
+.semana{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:6px}
+.sd{display:grid;gap:4px;border:1px solid #3A403C;border-radius:8px;padding:12px 14px;color:#D9CFC4;font-size:14px;min-width:0}
+.sd b{font:italic 400 22px var(--serif);color:var(--creme)}
+.sd-d{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe)}
+.resumo{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--papel);border-bottom:1px solid var(--linha)}
+.resumo .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:10px}
+.cont{display:flex;gap:14px;font-variant-numeric:tabular-nums;font-size:14px}
+.cont b{font-weight:600}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.chip{border:1px solid var(--linha);background:var(--creme);color:var(--oliva);border-radius:999px;padding:5px 12px;font:500 13px var(--sans);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--nero);color:var(--creme);border-color:var(--nero)}
+.btn{border:1px solid var(--nero);background:var(--nero);color:var(--creme);border-radius:6px;padding:8px 14px;font:500 14px var(--sans);cursor:pointer}
+.btn.sec{background:transparent;color:var(--nero)}
+.btn:focus-visible,.chip:focus-visible,textarea:focus-visible{outline:2px solid var(--taupe-esc);outline-offset:2px}
+main .wrap{padding-block:24px 80px;display:grid;gap:34px}
+.dia{display:grid;gap:14px}
+.dia>h2{font:italic 400 26px var(--serif);color:var(--taupe-esc);margin:0;padding-bottom:6px;border-bottom:1px solid var(--taupe)}
+.post{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;background:var(--papel);border:1px solid var(--linha);border-radius:10px;padding:18px}
+.post.st-aprovado{border-color:#B9D2C1}
+.post.st-ajustar{border-color:#E3BFA8}
+@media (max-width:720px){.post{grid-template-columns:minmax(0,1fr)}}
+.arte{position:relative}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;border-radius:8px;scrollbar-width:thin}
+.slide{flex:0 0 100%;scroll-snap-align:start;background:var(--grafite);border-radius:8px;overflow:hidden;aspect-ratio:4/5}
+.reel .slide{aspect-ratio:9/16}
+.slide video,.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.pontos{display:flex;gap:5px;justify-content:center;margin-top:8px}
+.pontos i{width:6px;height:6px;border-radius:50%;background:var(--linha)}
+.pontos i.on{background:var(--taupe-esc)}
+.nlam{position:absolute;top:8px;right:8px;background:rgba(25,28,26,.72);color:#fff;font-size:12px;padding:2px 8px;border-radius:999px}
+.info{display:grid;gap:10px;min-width:0;align-content:start}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--taupe-esc)}
+.tag{border:1px solid var(--taupe);border-radius:4px;padding:1px 7px;letter-spacing:.06em}
+.tag.novo{background:var(--nero);color:var(--creme);border-color:var(--nero)}
+.post h3{font:italic 400 24px/1.15 var(--serif);margin:0}
+.copy{white-space:pre-wrap;margin:0;color:var(--grafite)}
+.hash{color:var(--taupe-esc);font-size:13.5px;margin:0;overflow-wrap:anywhere}
+.obs{font-size:13px;background:#F3ECE3;border-left:3px solid var(--taupe);padding:6px 10px;margin:0;color:var(--oliva)}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.copiar{font-size:13px;padding:6px 10px}
+.aprov{display:grid;gap:8px;border-top:1px dashed var(--linha);padding-top:10px}
+.aprov .lin{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1px solid var(--linha);background:var(--creme);border-radius:6px;padding:8px 14px;font:500 14px var(--sans);cursor:pointer;color:var(--oliva)}
+.op.ok[aria-pressed="true"]{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.op.aj[aria-pressed="true"]{background:var(--ajbg);border-color:var(--aj);color:var(--aj)}
+textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:6px;padding:8px 10px;font:14px/1.45 var(--sans);background:#fff;color:var(--nero);resize:vertical}
+.salvo{font-size:12px;color:var(--taupe-esc)}
+.rodape{background:var(--nero);color:#D9CFC4}
+.rodape .wrap{padding-block:28px;display:grid;gap:12px}
+.rodape h2{font:italic 400 26px var(--serif);color:var(--creme);margin:0}
+#txtResp{background:#2C312E;color:#F0E8DF;border-color:#3A403C;min-height:120px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--nero);color:var(--creme);padding:8px 14px;border-radius:6px;font-size:14px;z-index:20}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<header class="topo"><div class="wrap">
+  <div class="eyebrow">Don Victtorio · Pizza &amp; Cucina · conteúdo orgânico</div>
+  <h1>Dezembro no Don,<br>post a post</h1>
+  <p class="intro">Aqui está tudo o que vai ao ar de 30/11 a 31/12: a arte pronta (vídeo ou foto), a data, a legenda e as hashtags. Toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. No fim da página, o botão <b>Copiar respostas</b> junta tudo para você mandar pra gente no WhatsApp.</p>
+  <div class="semana" aria-label="A semana do Don">
+    <div class="sd"><span class="sd-d">ter · qua · sex</span><b>Menu do Don</b><span>Entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa. Rolha Free para quem pede o menu.</span></div>
+    <div class="sd"><span class="sd-d">quinta</span><b>Dia de pizza</b><span>Rodízio a noite inteira, das clássicas às autorais.</span></div>
+    <div class="sd"><span class="sd-d">sáb · dom</span><b>Amigos e família</b><span>Confraternizações e mesa cheia: o ambiente e a experiência do Don.</span></div>
+  </div>
+</div></header>
+
+<div class="resumo"><div class="wrap">
+  <div class="cont" id="cont" aria-live="polite"></div>
+  <div class="filtros" role="group" aria-label="Filtrar posts">
+    <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
+    <button class="chip" data-f="Reels">Reels</button>
+    <button class="chip" data-f="Carrossel">Carrosséis</button>
+    <button class="chip" data-f="Estático">Estáticos</button>
+    <button class="chip" data-f="pend">Pendentes</button>
+  </div>
+</div></div>
+
+<main><div class="wrap" id="lista"><p>Carregando o calendário…</p></div></main>
+
+<footer class="rodape"><div class="wrap">
+  <h2>Enviar as respostas</h2>
+  <p style="margin:0;max-width:62ch">Copie o resumo abaixo e cole na conversa com a NEXA. Ele lista o que foi aprovado e cada ajuste pedido.</p>
+  <textarea id="txtResp" readonly aria-label="Resumo das respostas"></textarea>
+  <div class="acoes"><button class="btn sec" id="btnCopiarResp" style="color:var(--creme);border-color:var(--taupe)">Copiar respostas</button></div>
+</div></footer>
+
+<script>
+(function(){
+  const LS = "don-dez-aprov-v1";
+  let posts = [], estado = {}, filtro = "todos", db = null;
+  try { estado = JSON.parse(localStorage.getItem(LS) || "{}") || {}; } catch (e) { estado = {}; }
+  const $ = (s, r = document) => r.querySelector(s);
+  const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  function toast(msg){ const t = el("div", "toast", msg); document.body.appendChild(t); setTimeout(() => t.remove(), 1800); }
+  async function copiar(txt, alvo){
+    try { await navigator.clipboard.writeText(txt); toast("Copiado"); }
+    catch (e) { if (alvo) { alvo.focus(); alvo.select && alvo.select(); } toast("Selecione e copie com Ctrl+C"); }
+  }
+  function salvarLocal(){ try { localStorage.setItem(LS, JSON.stringify(estado)); } catch (e) {} }
+  async function salvar(id){
+    salvarLocal(); atualizaResumo();
+    if (!db) return;
+    try { await db.doc("aprovacoes/" + id).set({ status: estado[id]?.status || "", nota: estado[id]?.nota || "", em: new Date().toISOString() }); }
+    catch (e) { /* sem permissão de escrita: fica salvo neste aparelho e no resumo */ }
+  }
+
+  function midiaEl(p){
+    const box = el("div", "arte" + (p.tipo.startsWith("Reels") ? " reel" : ""));
+    const tr = el("div", "trilho"); box.appendChild(tr);
+    p.midia.forEach((m, i) => {
+      const s = el("div", "slide");
+      if (m.t === "v") {
+        const v = document.createElement("video");
+        v.src = m.src; v.poster = m.poster; v.preload = "none"; v.playsInline = true; v.setAttribute("playsinline", "");
+        if (p.tipo.startsWith("Reels")) { v.controls = true; }
+        else { v.muted = true; v.loop = true; v.autoplay = false; v.dataset.auto = "1"; }
+        v.setAttribute("aria-label", p.titulo + " · lâmina " + (i + 1));
+        s.appendChild(v);
+      } else {
+        const im = document.createElement("img"); im.src = m.src; im.loading = "lazy"; im.alt = p.titulo + " · lâmina " + (i + 1); s.appendChild(im);
+      }
+      tr.appendChild(s);
+    });
+    if (p.midia.length > 1) {
+      const n = el("span", "nlam", "1/" + p.midia.length); box.appendChild(n);
+      const pts = el("div", "pontos"); p.midia.forEach((_, i) => pts.appendChild(el("i", i ? "" : "on"))); box.appendChild(pts);
+      tr.addEventListener("scroll", () => {
+        const i = Math.round(tr.scrollLeft / tr.clientWidth);
+        n.textContent = (i + 1) + "/" + p.midia.length;
+        [...pts.children].forEach((d, k) => d.className = k === i ? "on" : "");
+        tr.querySelectorAll("video[data-auto]").forEach((v, k) => {});
+      }, { passive: true });
+    }
+    return box;
+  }
+
+  function postEl(p){
+    const st = estado[p.id] || {};
+    const card = el("article", "post" + (st.status ? " st-" + st.status : "")); card.id = "p-" + p.id; card.dataset.tipo = p.tipo;
+    card.appendChild(midiaEl(p));
+    const info = el("div", "info");
+    const meta = el("div", "meta");
+    meta.appendChild(el("span", "tag" + (p.novo ? " novo" : ""), p.tipo));
+    meta.appendChild(el("span", "", p.id + " · " + p.dia));
+    info.appendChild(meta);
+    info.appendChild(el("h3", "", p.titulo));
+    info.appendChild(el("p", "copy", p.copy));
+    info.appendChild(el("p", "hash", p.hashtags));
+    if (p.obs) info.appendChild(el("p", "obs", p.obs));
+    const ac = el("div", "acoes");
+    const bc = el("button", "btn sec copiar", "Copiar legenda + hashtags");
+    bc.addEventListener("click", () => copiar(p.copy + "\n\n" + p.hashtags));
+    ac.appendChild(bc); info.appendChild(ac);
+
+    const ap = el("div", "aprov");
+    const lin = el("div", "lin");
+    const bOk = el("button", "op ok", "✓ Aprovado"), bAj = el("button", "op aj", "Ajustar");
+    const ta = document.createElement("textarea"); ta.id = "nota-" + p.id; ta.placeholder = "O que você quer mudar neste post?"; ta.value = st.nota || "";
+    ta.hidden = st.status !== "ajustar"; ta.setAttribute("aria-label", "Ajuste para " + p.titulo);
+    const sv = el("span", "salvo", "");
+    function pinta(){
+      const s = estado[p.id]?.status || "";
+      bOk.setAttribute("aria-pressed", s === "aprovado"); bAj.setAttribute("aria-pressed", s === "ajustar");
+      card.className = "post" + (s ? " st-" + s : ""); ta.hidden = s !== "ajustar";
+    }
+    function marca(s){
+      const atual = estado[p.id]?.status;
+      estado[p.id] = { ...(estado[p.id] || {}), status: atual === s ? "" : s };
+      pinta(); salvar(p.id); sv.textContent = "Resposta guardada";
+      if (estado[p.id].status === "ajustar") ta.focus();
+      if (filtro === "pend") setTimeout(render, 600);
+    }
+    bOk.addEventListener("click", () => marca("aprovado"));
+    bAj.addEventListener("click", () => marca("ajustar"));
+    let tm; ta.addEventListener("input", () => { estado[p.id] = { ...(estado[p.id] || {}), nota: ta.value }; clearTimeout(tm); tm = setTimeout(() => { salvar(p.id); sv.textContent = "Ajuste guardado"; }, 700); });
+    lin.append(bOk, bAj, sv); ap.append(lin, ta); info.appendChild(ap);
+    pinta();
+    card.appendChild(info);
+    return card;
+  }
+
+  function visivel(p){
+    const s = estado[p.id]?.status || "";
+    if (filtro === "todos") return true;
+    if (filtro === "pend") return !s;
+    return p.tipo.startsWith(filtro);
+  }
+  let obsV;
+  function render(){
+    const lista = $("#lista"); lista.textContent = "";
+    const dias = {};
+    posts.filter(visivel).forEach(p => (dias[p.data] = dias[p.data] || []).push(p));
+    const chaves = Object.keys(dias).sort();
+    if (!chaves.length) { lista.appendChild(el("p", "", filtro === "pend" ? "Tudo respondido. Agora é só copiar as respostas no fim da página." : "Nenhum post neste filtro.")); }
+    chaves.forEach(k => {
+      const sec = el("section", "dia"); sec.appendChild(el("h2", "", dias[k][0].dia));
+      dias[k].forEach(p => sec.appendChild(postEl(p))); lista.appendChild(sec);
+    });
+    if (obsV) obsV.disconnect();
+    if ("IntersectionObserver" in window) {
+      obsV = new IntersectionObserver(es => es.forEach(e => {
+        const v = e.target;
+        if (e.isIntersecting && e.intersectionRatio > .6) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
+      }), { threshold: [0, .6, 1] });
+      lista.querySelectorAll("video[data-auto]").forEach(v => obsV.observe(v));
+    }
+    atualizaResumo();
+  }
+  function atualizaResumo(){
+    let ok = 0, aj = 0;
+    posts.forEach(p => { const s = estado[p.id]?.status; if (s === "aprovado") ok++; else if (s === "ajustar") aj++; });
+    const c = $("#cont"); c.textContent = "";
+    [["Posts", posts.length], ["Aprovados", ok], ["Ajustar", aj], ["Pendentes", posts.length - ok - aj]].forEach(([l, n]) => {
+      const s = el("span"); const b = el("b", "", String(n)); s.append(b, document.createTextNode(" " + l.toLowerCase())); c.appendChild(s);
+    });
+    const linhas = ["Don Victtorio · aprovação de dezembro", ""];
+    const aprov = posts.filter(p => estado[p.id]?.status === "aprovado").map(p => p.id);
+    linhas.push("APROVADOS (" + aprov.length + "): " + (aprov.join(", ") || "nenhum"), "");
+    const ajs = posts.filter(p => estado[p.id]?.status === "ajustar");
+    linhas.push("AJUSTES (" + ajs.length + "):");
+    ajs.forEach(p => linhas.push("• " + p.id + " " + p.titulo + " (" + p.dia + "): " + ((estado[p.id].nota || "").trim() || "sem detalhe")));
+    const pend = posts.filter(p => !estado[p.id]?.status).map(p => p.id);
+    if (pend.length) linhas.push("", "SEM RESPOSTA (" + pend.length + "): " + pend.join(", "));
+    $("#txtResp").value = linhas.join("\n");
+  }
+  document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+    filtro = b.dataset.f; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
+  }));
+  $("#btnCopiarResp").addEventListener("click", () => copiar($("#txtResp").value, $("#txtResp")));
+
+  fetch("posts.json").then(r => r.json()).then(j => { posts = j; render(); })
+    .catch(() => { $("#lista").textContent = "Não foi possível carregar o calendário. Recarregue a página."; });
+
+  // respostas compartilhadas (quando o visitante tem acesso): carrega e mantém em dia
+  (async () => {
+    try {
+      db = window.claude ? await window.claude.use("db") : null;
+      if (!db) return;
+      db.collection("aprovacoes").onSnapshot(snap => {
+        let mudou = false;
+        snap.docs.forEach(d => {
+          const v = d.data(); const id = d.id;
+          if (v && (v.status !== estado[id]?.status || (v.nota || "") !== (estado[id]?.nota || ""))) { estado[id] = { status: v.status || "", nota: v.nota || "" }; mudou = true; }
+        });
+        if (mudou) { salvarLocal(); if (posts.length && !document.activeElement?.matches("textarea")) render(); else atualizaResumo(); }
+      }, () => {});
+    } catch (e) { db = null; }
+  })();
+})();
+</script>
+
+</body>
+</html>
