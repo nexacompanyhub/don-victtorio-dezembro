@@ -38,6 +38,9 @@ h1{font:italic 400 clamp(34px,6vw,54px)/1.02 var(--serif);margin:0;text-wrap:bal
 .chip[aria-pressed="true"]{background:var(--nero);color:var(--creme);border-color:var(--nero)}
 .btn{border:1px solid var(--nero);background:var(--nero);color:var(--creme);border-radius:6px;padding:8px 14px;font:500 14px var(--sans);cursor:pointer}
 .btn.sec{background:transparent;color:var(--nero)}
+#btnEnviarResumo{background:var(--taupe);border-color:var(--taupe);color:var(--nero);margin-right:8px}
+.nome{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font:500 14px var(--sans);color:var(--creme)}
+.nome input{font:400 15px var(--sans);padding:8px 10px;border-radius:6px;border:1px solid var(--taupe);background:transparent;color:var(--creme);min-width:0;width:260px;max-width:100%}
 .btn:focus-visible,.chip:focus-visible,textarea:focus-visible{outline:2px solid var(--taupe-esc);outline-offset:2px}
 main .wrap{padding-block:24px 80px;display:grid;gap:34px}
 .dia{display:grid;gap:14px}
@@ -83,7 +86,8 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
 <header class="topo"><div class="wrap">
   <div class="eyebrow">Don Victtorio · Pizza &amp; Cucina · conteúdo orgânico</div>
   <h1>Dezembro no Don,<br>post a post</h1>
-  <p class="intro">Aqui está tudo o que vai ao ar de 30/11 a 31/12: a arte pronta (vídeo ou foto), a data, a legenda e as hashtags. Toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. No fim da página, o botão <b>Copiar respostas</b> junta tudo para você mandar pra gente no WhatsApp.</p>
+  <p class="intro">Aqui está tudo o que vai ao ar de 30/11 a 31/12: a arte pronta (vídeo ou foto), a data, a legenda e as hashtags. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar: sua resposta chega direto para a NEXA, na hora.</p>
+  <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
   <div class="semana" aria-label="A semana do Don">
     <div class="sd"><span class="sd-d">ter · qua · sex</span><b>Menu do Don</b><span>Entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa. Rolha Free para quem pede o menu.</span></div>
     <div class="sd"><span class="sd-d">quinta</span><b>Dia de pizza</b><span>Rodízio a noite inteira, das clássicas às autorais.</span></div>
@@ -106,9 +110,9 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
 
 <footer class="rodape"><div class="wrap">
   <h2>Enviar as respostas</h2>
-  <p style="margin:0;max-width:62ch">Copie o resumo abaixo e cole na conversa com a NEXA. Ele lista o que foi aprovado e cada ajuste pedido.</p>
+  <p style="margin:0;max-width:62ch">Cada aprovação e cada ajuste já chega direto para a NEXA. Quando terminar, toque em <b>Enviar resumo para a NEXA</b> para fechar a revisão.</p>
   <textarea id="txtResp" readonly aria-label="Resumo das respostas"></textarea>
-  <div class="acoes"><button class="btn sec" id="btnCopiarResp" style="color:var(--creme);border-color:var(--taupe)">Copiar respostas</button></div>
+  <div class="acoes"><button class="btn" id="btnEnviarResumo">Enviar resumo para a NEXA</button><button class="btn sec" id="btnCopiarResp" style="color:var(--creme);border-color:var(--taupe)">Copiar respostas</button></div>
 </div></footer>
 
 <script>
@@ -124,8 +128,31 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     catch (e) { if (alvo) { alvo.focus(); alvo.select && alvo.select(); } toast("Selecione e copie com Ctrl+C"); }
   }
   function salvarLocal(){ try { localStorage.setItem(LS, JSON.stringify(estado)); } catch (e) {} }
+  const JF = "https://submit.jotform.com/submit/263347762738065";
+  const JFID = "263347762738065";
+  const timers = {};
+  function nomeCliente(){ try { return localStorage.getItem(LS + "-nome") || ""; } catch (e) { return ""; } }
+  function enviaJF(campos){
+    const f = new FormData();
+    f.append("formID", JFID); f.append("simple_spc", JFID + "-" + JFID);
+    f.append("q2_q2_textbox0", campos.post || ""); f.append("q3_q3_textbox1", campos.titulo || "");
+    f.append("q4_q4_textbox2", campos.data || ""); f.append("q5_q5_textbox3", campos.status || "");
+    f.append("q6_q6_textarea4", campos.obs || ""); f.append("q7_q7_textbox5", nomeCliente() || "Cliente");
+    return fetch(JF, { method: "POST", mode: "no-cors", body: f });
+  }
+  function agendaEnvio(id){
+    clearTimeout(timers[id]);
+    timers[id] = setTimeout(async () => {
+      const p = posts.find(x => x.id === id); const st = estado[id] || {};
+      const status = st.status === "aprovado" ? "Aprovado" : st.status === "ajustar" ? "Ajustar" : "Resposta desfeita";
+      try {
+        await enviaJF({ post: id, titulo: p ? p.titulo : "", data: p ? p.dia : "", status, obs: st.nota || "" });
+        const sv = document.getElementById("sv-" + id); if (sv) sv.textContent = "Enviado para a NEXA ✓";
+      } catch (e) { const sv = document.getElementById("sv-" + id); if (sv) sv.textContent = "Sem conexão: tente de novo"; }
+    }, 2500);
+  }
   async function salvar(id){
-    salvarLocal(); atualizaResumo();
+    salvarLocal(); atualizaResumo(); agendaEnvio(id);
     if (!db) return;
     try { await db.doc("aprovacoes/" + id).set({ status: estado[id]?.status || "", nota: estado[id]?.nota || "", em: new Date().toISOString() }); }
     catch (e) { /* sem permissão de escrita: fica salvo neste aparelho e no resumo */ }
@@ -184,7 +211,7 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     const bOk = el("button", "op ok", "✓ Aprovado"), bAj = el("button", "op aj", "Ajustar");
     const ta = document.createElement("textarea"); ta.id = "nota-" + p.id; ta.placeholder = "O que você quer mudar neste post?"; ta.value = st.nota || "";
     ta.hidden = st.status !== "ajustar"; ta.setAttribute("aria-label", "Ajuste para " + p.titulo);
-    const sv = el("span", "salvo", "");
+    const sv = el("span", "salvo", ""); sv.id = "sv-" + p.id;
     function pinta(){
       const s = estado[p.id]?.status || "";
       bOk.setAttribute("aria-pressed", s === "aprovado"); bAj.setAttribute("aria-pressed", s === "ajustar");
@@ -254,6 +281,13 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
     filtro = b.dataset.f; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
   }));
   $("#btnCopiarResp").addEventListener("click", () => copiar($("#txtResp").value, $("#txtResp")));
+  $("#btnEnviarResumo").addEventListener("click", async (ev) => {
+    const b = ev.currentTarget; b.disabled = true; b.textContent = "Enviando…";
+    try { await enviaJF({ post: "RESUMO", titulo: "Revisão completa de dezembro", data: new Date().toLocaleString("pt-BR"), status: "Resumo", obs: $("#txtResp").value }); b.textContent = "Resumo enviado ✓"; toast("Enviado para a NEXA"); }
+    catch (e) { b.disabled = false; b.textContent = "Enviar resumo para a NEXA"; toast("Sem conexão: tente de novo"); }
+  });
+  const inNome = $("#nomeCliente");
+  if (inNome) { inNome.value = nomeCliente(); inNome.addEventListener("input", () => { try { localStorage.setItem(LS + "-nome", inNome.value.trim()); } catch (e) {} }); }
 
   fetch("posts.json").then(r => r.json()).then(j => { posts = j; render(); })
     .catch(() => { $("#lista").textContent = "Não foi possível carregar o calendário. Recarregue a página."; });
