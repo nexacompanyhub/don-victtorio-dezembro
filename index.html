@@ -39,6 +39,9 @@ h1{font:italic 400 clamp(34px,6vw,54px)/1.02 var(--serif);margin:0;text-wrap:bal
 .btn{border:1px solid var(--nero);background:var(--nero);color:var(--creme);border-radius:6px;padding:8px 14px;font:500 14px var(--sans);cursor:pointer}
 .btn.sec{background:transparent;color:var(--nero)}
 #btnEnviarResumo{background:var(--taupe);border-color:var(--taupe);color:var(--nero);margin-right:8px}
+.btn-camp{justify-self:start;display:inline-block;background:var(--taupe);color:var(--nero);border-radius:6px;padding:11px 18px;font:600 15px var(--sans);text-decoration:none;letter-spacing:.02em}
+.btn-camp:hover{background:#CBB7A3}
+.btn-camp:focus-visible{outline:2px solid var(--creme);outline-offset:2px}
 .nome{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font:500 14px var(--sans);color:var(--creme)}
 .nome input{font:400 15px var(--sans);padding:8px 10px;border-radius:6px;border:1px solid var(--taupe);background:transparent;color:var(--creme);min-width:0;width:260px;max-width:100%}
 .btn:focus-visible,.chip:focus-visible,textarea:focus-visible{outline:2px solid var(--taupe-esc);outline-offset:2px}
@@ -87,6 +90,7 @@ textarea{width:100%;min-height:64px;border:1px solid var(--linha);border-radius:
   <div class="eyebrow">Don Victtorio · Pizza &amp; Cucina · conteúdo orgânico</div>
   <h1>Dezembro no Don,<br>post a post</h1>
   <p class="intro">Aqui está tudo o que vai ao ar de 30/11 a 31/12: a arte pronta (vídeo ou foto), a data, a legenda e as hashtags. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar: fica salvo aqui no link e a NEXA vê na hora.</p>
+  <a class="btn-camp" href="campanha/">Ver a campanha de anúncios de dezembro →</a>
   <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
   <div class="semana" aria-label="A semana do Don">
     <div class="sd"><span class="sd-d">ter · qua · sex</span><b>Menu do Don</b><span>Entrada, prato principal e sobremesa do Chef por R$ 109 por pessoa. Rolha Free para quem pede o menu.</span></div>
